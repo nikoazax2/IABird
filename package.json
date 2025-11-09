@@ -1,0 +1,25 @@
+{
+  "name": "bird-ai-learning-simulation",
+  "version": "1.0.0",
+  "description": "Simulation d'apprentissage de vol par IA avec algorithmes génétiques",
+  "main": "bird-ai-simulation.js",
+  "scripts": {
+    "start": "node bird-ai-simulation.js",
+    "simulate": "node bird-ai-simulation.js"
+  },
+  "keywords": [
+    "ai",
+    "machine-learning",
+    "genetic-algorithm",
+    "neural-network",
+    "simulation",
+    "evolution",
+    "bird",
+    "physics"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
